@@ -1,0 +1,173 @@
+/* PlutoHacks case study - all custom styles are scoped to this page. */
+.pluto-page{background:#f4f6fa;color:#182039}
+.pluto-page .project-topbar{max-width:1200px}
+.pluto-content{max-width:1180px;padding-top:8px}
+.pluto-hero{position:relative;isolation:isolate;min-height:600px;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);align-items:center;gap:34px;border-radius:26px;background:radial-gradient(circle at 81% 32%,rgba(255,110,33,.18) 0%,transparent 40%),linear-gradient(120deg,#10162f 4%,#1a2147 55%,#10152d 100%);color:#fff;overflow:hidden;padding:58px 58px 123px;box-shadow:0 20px 52px #19224428}
+.pluto-hero-copy{position:relative;z-index:4}
+.pluto-overline{font-size:11px;letter-spacing:2px;font-weight:800;color:#ffb988;display:flex;gap:11px;align-items:center;margin:0 0 30px;text-transform:uppercase;flex-wrap:wrap}
+.pluto-overline-sep{opacity:.4}.pluto-dot{width:7px;height:7px;border-radius:50%;background:#ff802b;box-shadow:0 0 16px #ff862bbf}
+.pluto-hero h1{font-size:clamp(46px,5.55vw,78px);line-height:1.03;letter-spacing:-.067em;margin:0 0 22px;color:#fff;font-weight:850}
+.pluto-hero h1 em{font-style:normal;color:#ff8335}
+.pluto-hero-intro{max-width:500px;font-size:16px;line-height:1.75;color:#d8dceb;margin:0 0 22px}
+.pluto-topic-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:27px}
+.pluto-topic-row span{padding:5px 10px;border:1px solid #9eafd358;color:#e6eafb;border-radius:999px;font-size:11px}
+.pluto-button{display:inline-flex;align-items:center;gap:20px;justify-content:space-between;border-radius:50px;padding:13px 21px;font-size:13px;font-weight:800}
+.pluto-button-primary{background:#ff7929;color:#101633;box-shadow:0 7px 25px #ff792942;transition:background .2s,transform .2s}
+.pluto-button-primary:hover{transform:translateY(-2px);background:#ff9a4e}
+.pluto-button-primary span{font-size:21px;line-height:1}
+.pluto-hero-visual{z-index:3;position:relative;display:flex;justify-content:center;align-items:center;min-width:0;transform:rotate(4deg)}
+.pluto-hero-art{width:min(100%,340px);margin:0;box-shadow:0 25px 60px #05071483;border:1px solid #ffffff30;background:#ff700b;border-radius:19px;overflow:hidden;position:relative}
+.pluto-hero-art img{width:100%;aspect-ratio:850/1360;object-fit:cover}
+.pluto-hero-art figcaption{position:absolute;bottom:0;left:0;right:0;padding:17px 13px 12px;text-transform:uppercase;font-size:9px;font-weight:800;letter-spacing:1px;color:white;background:linear-gradient(transparent,#10162ccf)}
+.pluto-float-stamp{position:absolute;right:-4%;top:4%;color:#f9f1df;border:1px solid #ffa7776b;background:#131c35;border-radius:50%;height:95px;width:95px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:10px;line-height:1.65;font-weight:800;letter-spacing:.07em;transform:rotate(14deg)}
+.pluto-orbit{position:absolute;border:1px solid #ffffff11;border-radius:50%;pointer-events:none;z-index:0}.pluto-orbit-one{height:530px;width:530px;right:-110px;top:-230px}.pluto-orbit-two{height:710px;width:710px;right:-360px;top:-40px}
+.pluto-hero-waves{position:absolute;left:0;bottom:-1px;width:100%;height:132px;z-index:2;pointer-events:none;object-fit:fill;opacity:.86}
+.pluto-contents{position:sticky;top:4px;z-index:10;display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:22px 0 26px;padding:14px 18px;border:1px solid #e1e7f0;background:#ffffffed;box-shadow:0 10px 32px #16213d0d;border-radius:14px;backdrop-filter:blur(14px)}
+.pluto-contents-label{font-size:10px;font-weight:900;letter-spacing:1.7px;color:#d76c2e;padding-right:8px;border-right:1px solid #e3e8f0}
+.pluto-contents a{font-size:12px;color:#405473;font-weight:700;white-space:nowrap}
+.pluto-contents a:hover{color:#e56e2a}
+.pluto-section{padding:67px 0 15px;scroll-margin-top:78px}
+.pluto-section-heading{max-width:860px;margin:0 0 29px}
+.pluto-kicker,.pluto-label{color:#e56e28;text-transform:uppercase;font-weight:850;font-size:11px;letter-spacing:2px;margin:0 0 14px}
+.pluto-section h2{font-size:clamp(32px,4.4vw,53px);letter-spacing:-.052em;line-height:1.1;margin:0 0 14px;color:#151d38;max-width:850px}
+.pluto-section-heading>p:last-child:not(.pluto-kicker){font-size:16px;color:#64718b;line-height:1.7;margin:4px 0 0}
+.pluto-overview-layout{display:grid;grid-template-columns:1.12fr .88fr;gap:34px;align-items:start}
+.pluto-lead{font-size:17px;line-height:1.82;color:#43536e}.pluto-lead p:first-child{margin-top:0}
+.pluto-facts{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:26px;border-radius:19px;background:#fff;border:1px solid #e7eaf0;box-shadow:0 12px 32px #23315409}
+.pluto-facts div{display:flex;flex-direction:column;gap:9px}.pluto-facts span{font-weight:800;font-size:10px;letter-spacing:1.3px;color:#e36e2e}.pluto-facts strong{font-size:13px;line-height:1.6;color:#2a3953}
+.pluto-year-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pluto-year-card{overflow:hidden;border-radius:19px;background:#171b38;color:#f9fbff;display:grid;grid-template-columns:minmax(0,1fr) 43%;min-height:298px;box-shadow:0 14px 36px #19223b17}
+.year-2026{background:#f97616;color:#17162f}
+.pluto-year-card-text{padding:27px 17px 27px 27px;display:flex;flex-direction:column;justify-content:center}
+.pluto-year-label{font-size:10px;letter-spacing:1.7px;font-weight:850;color:#aab5e0}.year-2026 .pluto-year-label{color:#4f2414}
+.pluto-year-card h3{font-size:clamp(18px,2.1vw,29px);letter-spacing:-1.2px;line-height:1.11;margin:12px 0}
+.pluto-year-card p{font-size:13px;line-height:1.65;color:#d1d6e6;margin:0}.year-2026 p{color:#371b18}
+.pluto-year-card-img{overflow:hidden;min-height:260px}.pluto-year-card img{width:100%;height:100%;object-fit:cover;object-position:center}
+.pluto-micro-note{display:flex;align-items:start;gap:16px;border-radius:14px;border:1px solid #e8eaf2;background:#fff;margin:18px 0 0;padding:16px 20px}.pluto-micro-note>span{font-size:24px;color:#e77030}.pluto-micro-note p{font-size:14px;color:#53617a;line-height:1.65;margin:0}
+.pluto-identity-grid{display:grid;grid-template-columns:minmax(270px,.77fr) minmax(0,1.23fr);gap:22px;margin-bottom:23px}
+.pluto-identity-art{position:relative;display:flex;justify-content:center;background:linear-gradient(125deg,#ff7b10,#ffa657);border-radius:22px;overflow:hidden;max-height:680px;box-shadow:0 14px 32px #d9792b21}
+.pluto-identity-art img{width:min(100%,420px);object-fit:contain;height:auto}
+.pluto-caption-on-image{position:absolute;left:17px;bottom:15px;background:#171932;color:#fff;padding:9px 14px;font-size:11px;font-weight:700;border-radius:40px}
+.pluto-identity-copy{background:white;border-radius:22px;border:1px solid #e8ebf2;padding:32px 31px}
+.pluto-decision{display:grid;grid-template-columns:33px 1fr;gap:12px;border-top:1px solid #e6ebf4;padding:22px 0}
+.pluto-decision>span{color:#e57632;font-weight:850;font-size:15px}.pluto-decision h3{font-size:20px;line-height:1.2;margin:0 0 8px;color:#202b45}.pluto-decision p{font-size:14px;line-height:1.68;color:#62718b;margin:0}
+.pluto-mini-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.pluto-mini-tags span{font-size:11px;border-radius:24px;background:#f1f4f9;color:#485d7a;font-weight:750;padding:6px 11px}
+.pluto-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pluto-gallery-grid figure{margin:0;background:white;border-radius:17px;overflow:hidden;border:1px solid #e7e9f0;box-shadow:0 6px 20px #2030400d}
+.pluto-gallery-grid figure img{width:100%;height:360px;object-fit:contain;background:#ebeef3}
+.pluto-gallery-grid figcaption{padding:15px 17px;display:flex;justify-content:space-between;gap:7px;flex-wrap:wrap}.pluto-gallery-grid figcaption strong{font-size:13px}.pluto-gallery-grid figcaption span{font-size:11px;color:#75829b}
+.pluto-production{margin-top:40px;padding:59px 30px;background:#e9eef7;border:1px solid #e1e8f2;border-radius:24px}
+.pluto-production .pluto-section-heading{margin-bottom:24px}
+.pluto-production-feature{display:grid;grid-template-columns:1fr 1.03fr;overflow:hidden;border-radius:20px;background:#fff;box-shadow:0 13px 40px #1921430f}
+.pluto-production-copy{padding:32px}.pluto-pill{font-size:10px;font-weight:850;letter-spacing:1.2px;color:#dc6a30;text-transform:uppercase}
+.pluto-production h3{font-size:clamp(22px,2.7vw,32px);line-height:1.15;letter-spacing:-1.25px;margin:15px 0;color:#1b2843}
+.pluto-production p{font-size:14px;line-height:1.72;color:#596882}
+.pluto-production-image{margin:0;background:#d6dce8;min-height:375px;display:flex;flex-direction:column}
+.pluto-production-image img{height:100%;min-height:360px;max-height:480px;width:100%;object-fit:cover;object-position:center}
+.pluto-production figcaption{font-size:11px;color:#6b7891;line-height:1.5;padding:11px 14px;background:white}
+.pluto-numbers{display:flex;gap:15px;justify-content:space-between;margin:18px 0 11px;border-top:1px solid #e9edf3;padding-top:20px}
+.pluto-numbers div{display:flex;flex-direction:column;gap:4px}.pluto-numbers strong{color:#f17329;font-size:clamp(23px,2.6vw,34px);letter-spacing:-1px;line-height:1}.pluto-numbers span{font-size:10px;color:#697994;line-height:1.4}
+.pluto-production .pluto-footnote{font-size:11px;color:#7b8496;margin-bottom:0}
+.pluto-process-pair{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:18px;margin-top:20px}
+.pluto-process-pair>figure{margin:0;border-radius:19px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.pluto-process-pair>figure img{height:380px;width:100%;object-fit:cover;object-position:center 34%}
+.pluto-process-text{background:#fff;border-radius:19px;padding:29px 27px;min-width:0}
+.pluto-process-text>p{max-width:610px}
+.pluto-keychain-photo{margin:16px 0 0;background:#f3f8fa;display:grid;grid-template-columns:185px 1fr;align-items:center;border-radius:15px;overflow:hidden}
+.pluto-keychain-photo img{width:185px;height:218px;object-fit:cover}
+.pluto-keychain-photo figcaption{background:none;font-weight:650;padding:22px}
+.pluto-trophy{margin-top:24px;background:#151b39;border-radius:22px;padding:35px;color:white}
+.pluto-trophy .pluto-pill{color:#ffab68}
+.pluto-trophy h3{color:#fff;max-width:700px}.pluto-trophy p{color:#e0e5f1;max-width:880px}
+.pluto-trophy-photos{display:grid;grid-template-columns:.85fr .85fr 1.4fr;gap:12px;margin-top:25px}
+.pluto-trophy-photos figure{margin:0;min-width:0;background:#0d1330;border-radius:15px;overflow:hidden}
+.pluto-trophy-photos figure img{width:100%;height:270px;object-fit:cover}.pluto-trophy-photos figure:nth-child(1) img{object-position:center 35%}.pluto-trophy-photos figure:nth-child(2) img{object-position:center 50%}
+.pluto-trophy-photos figcaption{background:#fefefe;color:#596780;padding:10px 12px;font-size:11px;font-weight:750}
+.pluto-links-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.pluto-site-card{display:flex;flex-direction:column;min-height:245px;padding:26px;border-radius:18px;background:#fff;border:1px solid #e7ebf1;transition:transform .18s,border-color .18s;box-shadow:0 9px 24px #2a395709}
+.pluto-site-card:hover{transform:translateY(-4px);border-color:#f5a375}.pluto-site-card-featured{background:#17213f;color:#fff}
+.pluto-site-card>span{font-size:10px;letter-spacing:1.2px;color:#db672e;font-weight:800}.pluto-site-card-featured>span{color:#ffb281}
+.pluto-site-card h3{font-size:24px;letter-spacing:-.7px;line-height:1.15;margin:15px 0 12px}.pluto-site-card p{font-size:13px;line-height:1.6;margin:0 0 14px;color:#617089;flex:1}.pluto-site-card-featured p{color:#d5ddf1}
+.pluto-site-card small{font-weight:800;color:#e47233}
+.pluto-transparency{border:1px solid #dae2ee;background:#eaf0f8;display:flex;gap:15px;border-radius:14px;margin-top:18px;padding:15px 19px}
+.pluto-transparency>span{font-size:24px;color:#e66b29}.pluto-transparency p{font-size:13px;color:#52637d;line-height:1.7;margin:0}
+.pluto-reflection{display:grid;grid-template-columns:1.16fr .84fr;gap:34px;align-items:start}.pluto-reflection>div>p:not(.pluto-kicker){font-size:15px;line-height:1.8;color:#5a6780}
+.pluto-future-note{padding:17px 20px;background:#fff6ee;border-left:4px solid #fa862a;border-radius:7px}
+.pluto-reflection-panel{background:#fff;border-radius:20px;padding:27px 32px;border:1px solid #e6eaf2}.pluto-reflection-panel ul{list-style:none;margin:0;padding:0}.pluto-reflection-panel li{padding:11px 0 11px 23px;border-bottom:1px solid #e8eaf2;font-size:13px;font-weight:650;color:#42536f;position:relative}.pluto-reflection-panel li::before{content:'✓';color:#dc6e36;position:absolute;left:0}.pluto-reflection-panel li:last-child{border:none}
+.pluto-credits{border-top:1px solid #dfe6f0;margin:44px 0 0;padding:22px 0}.pluto-credits p{font-size:12px;color:#718098;line-height:1.8;max-width:1050px;margin:0}
+.pluto-page .project-music-zone{margin-top:3px}
+@media(min-width:1100px){.pluto-hero{min-height:640px}.pluto-hero-art{width:360px}}
+@media(max-width:960px){.pluto-hero{padding:48px 34px 112px;gap:15px;min-height:560px}.pluto-contents{gap:13px}.pluto-identity-grid{grid-template-columns:.9fr 1.1fr}.pluto-identity-copy{padding:22px}.pluto-production{padding:42px 20px}.pluto-year-card{grid-template-columns:1fr 42%}.pluto-facts{grid-template-columns:1fr}.pluto-trophy-photos figure img{height:220px}}
+@media(max-width:740px){.pluto-content{padding:12px 16px 55px}.pluto-hero{grid-template-columns:1fr;padding:39px 26px 110px;gap:22px}.pluto-hero h1{font-size:clamp(40px,9vw,64px)}.pluto-hero-intro{font-size:14px}.pluto-hero-visual{transform:rotate(3deg)}.pluto-hero-art{width:min(66%,280px)}.pluto-float-stamp{right:12%;top:0}.pluto-hero-waves{height:97px}.pluto-contents{position:static;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap;margin:15px 0 10px;gap:17px}.pluto-overview-layout,.pluto-year-grid,.pluto-identity-grid,.pluto-production-feature,.pluto-process-pair,.pluto-reflection{grid-template-columns:1fr}.pluto-section{padding:49px 0 10px}.pluto-identity-art{max-height:520px}.pluto-identity-art img{width:360px}.pluto-year-card{min-height:260px}.pluto-gallery-grid{grid-template-columns:repeat(2, minmax(0,1fr))}.pluto-gallery-grid figure img{height:245px}.pluto-gallery-grid figure:last-child{grid-column:1/-1}.pluto-production-image{min-height:auto}.pluto-production-image img{min-height:260px;max-height:400px}.pluto-process-pair>figure img{height:330px}.pluto-trophy-photos{grid-template-columns:1fr 1fr}.pluto-trophy-photos figure:nth-child(3){grid-column:1/-1}.pluto-links-grid{grid-template-columns:1fr}.pluto-site-card{min-height:180px}}
+@media(max-width:440px){.pluto-hero{padding:29px 20px 88px;min-height:auto}.pluto-overline{font-size:10px;gap:7px}.pluto-hero h1{font-size:40px}.pluto-hero-art{width:73%;max-width:250px}.pluto-hero-waves{height:80px}.pluto-topic-row span{font-size:10px}.pluto-section h2{font-size:32px}.pluto-lead{font-size:15px}.pluto-facts{grid-template-columns:1fr 1fr;padding:16px;gap:14px}.pluto-facts strong{font-size:11px}.pluto-year-card{grid-template-columns:1fr 43%;min-height:235px}.pluto-year-card-text{padding:18px 9px 18px 17px}.pluto-year-card h3{font-size:18px}.pluto-year-card p{font-size:11px}.pluto-year-card-img{min-height:235px}.pluto-identity-copy{padding:20px}.pluto-gallery-grid{grid-template-columns:1fr}.pluto-gallery-grid figure:last-child{grid-column:auto}.pluto-gallery-grid figure img{height:390px}.pluto-production{margin-top:25px;padding:35px 13px}.pluto-production-copy{padding:23px}.pluto-numbers{gap:6px}.pluto-numbers strong{font-size:24px}.pluto-process-text{padding:22px}.pluto-keychain-photo{grid-template-columns:130px 1fr}.pluto-keychain-photo img{width:130px;height:170px}.pluto-keychain-photo figcaption{font-size:11px;padding:10px}.pluto-trophy{padding:25px 16px}.pluto-trophy-photos figure img{height:210px}}
+@media(prefers-reduced-motion:reduce){.pluto-button-primary,.pluto-site-card{transition:none}.pluto-button-primary:hover,.pluto-site-card:hover{transform:none}}
+
+/* Supporting scope and an optional educational-process archive */
+.pluto-scope-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 22px}
+.pluto-scope-strip>div{background:white;border:1px solid #e4eaf3;border-radius:14px;padding:20px}
+.pluto-scope-strip span{display:block;color:#e57230;font-size:10px;font-weight:850;letter-spacing:1.2px;margin-bottom:12px}
+.pluto-scope-strip strong{display:block;font-size:14px;line-height:1.4;color:#26314e}
+.pluto-scope-strip p{font-size:12px;line-height:1.6;color:#66748d;margin:8px 0 0}
+.pluto-archive-note{margin-top:20px;border:1px solid #dce5f2;background:#fff;border-radius:15px;overflow:hidden}
+.pluto-archive-note summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:15px;font-size:13px;color:#344864;font-weight:800;padding:18px 21px}
+.pluto-archive-note summary::-webkit-details-marker{display:none}
+.pluto-archive-note summary span{font-size:24px;color:#d66a2a;font-weight:500;transition:transform .15s}
+.pluto-archive-note[open] summary span{transform:rotate(45deg)}
+.pluto-archive-detail{padding:3px 20px 24px;display:grid;grid-template-columns:1fr 280px;gap:23px;align-items:start}
+.pluto-archive-detail h3{font-size:23px;margin:0 0 12px}
+.pluto-archive-detail p{max-width:580px}
+.pluto-archive-detail img{width:100%;max-height:440px;object-fit:contain;background:#e7effc;border-radius:11px}
+@media(max-width:740px){.pluto-scope-strip{grid-template-columns:1fr}.pluto-archive-detail{grid-template-columns:1fr}}
+@media(max-width:560px){.pluto-page .project-topbar>span{display:none}.pluto-page .project-topbar .project-top-links{margin-left:auto;gap:8px}}
+
+/* Campaign redesign: an evidence-led before/after story using original campaign artwork. */
+.pluto-campaign{position:relative}
+.pluto-campaign-story{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pluto-campaign-story>div{padding:29px;border-radius:20px;min-width:0;border:1px solid #e2e7f1}
+.pluto-campaign-problem{background:#f2f2fa}
+.pluto-campaign-response{background:#192144;border-color:#29345c!important;color:white}
+.pluto-campaign-response .pluto-pill{color:#ffb181}
+.pluto-campaign-story h3{font-size:clamp(22px,2.7vw,31px);line-height:1.16;letter-spacing:-.035em;margin:13px 0;color:#202945}
+.pluto-campaign-response h3{color:#fff}
+.pluto-campaign-story p{font-size:14px;line-height:1.75;color:#586783;margin:10px 0 0}
+.pluto-campaign-response p{color:#d6def2}
+.pluto-campaign-story strong{color:inherit}
+.pluto-campaign-metrics{display:grid;grid-template-columns:1fr 1fr 1fr;gap:13px;margin:19px 0 36px}
+.pluto-campaign-metric{display:flex;flex-direction:column;justify-content:center;gap:7px;background:#fff;border:1px solid #e4eaf2;border-radius:17px;padding:22px 23px;min-width:0}
+.pluto-campaign-metric>strong{font-size:17px;line-height:1.26;letter-spacing:-.02em;color:#25314d}
+.pluto-campaign-metric>span:last-child{font-size:12px;line-height:1.55;color:#65738c}
+.pluto-campaign-count{background:#fff0e6;border-color:#fce1cc}
+.pluto-campaign-count>strong{font-size:clamp(45px,6vw,72px);color:#df6b29;letter-spacing:-.075em;line-height:1}
+.pluto-campaign-count>strong span{font-size:.53em;vertical-align:top;letter-spacing:0}
+.pluto-metric-icon{font-size:29px;line-height:1;color:#e47738;margin-bottom:3px}
+.pluto-campaign-gallery-heading{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:19px}
+.pluto-campaign-gallery-heading h3{font-size:clamp(22px,2.7vw,32px);letter-spacing:-.035em;margin:0;color:#1c2944;line-height:1.15}
+.pluto-campaign-gallery-heading p{font-size:12px;line-height:1.55;color:#77839b;max-width:290px;margin:0}
+.pluto-campaign-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.pluto-campaign-sample{display:flex;flex-direction:column;min-width:0;margin:0;background:#fff;border-radius:17px;overflow:hidden;border:1px solid #e3e7f0;box-shadow:0 8px 26px #1729430c}
+.pluto-campaign-frame{height:270px;display:flex;align-items:center;justify-content:center;background:#e7edf7;padding:15px}
+.pluto-campaign-older .pluto-campaign-frame{background:#252346}
+.pluto-campaign-frame img{max-width:100%;max-height:100%;height:100%;width:100%;object-fit:contain;box-shadow:0 7px 15px #111c362a}
+.pluto-campaign-sample figcaption{padding:18px;display:flex;flex-direction:column;gap:7px;flex:1}
+.pluto-campaign-sample figcaption>span{font-size:9px;letter-spacing:1.1px;font-weight:850;color:#db6a34}
+.pluto-campaign-sample figcaption>strong{font-size:14px;line-height:1.4;color:#273753}
+.pluto-campaign-sample figcaption>small{font-size:11px;line-height:1.55;color:#687792}
+.pluto-campaign-lesson{display:flex;gap:13px;background:#fff;border-left:3px solid #fa8b49;border-radius:13px;padding:18px 20px;margin-top:17px}
+.pluto-campaign-lesson>span{font-size:24px;color:#f07a39;line-height:1}
+.pluto-campaign-lesson p{font-size:13px;line-height:1.68;color:#52637e;margin:0}
+@media(max-width:740px){
+ .pluto-campaign-story{grid-template-columns:1fr}
+ .pluto-campaign-metrics{grid-template-columns:1fr 1fr}
+ .pluto-campaign-count{grid-column:1/-1}
+ .pluto-campaign-gallery-heading{display:block}
+ .pluto-campaign-gallery-heading p{margin-top:10px;max-width:none}
+ .pluto-campaign-gallery{grid-template-columns:1fr 1fr}
+ .pluto-campaign-sample:last-child{grid-column:1/-1}
+ .pluto-campaign-frame{height:225px}
+}
+@media(max-width:480px){
+ .pluto-campaign-story>div{padding:23px}
+ .pluto-campaign-metrics,.pluto-campaign-gallery{grid-template-columns:1fr}
+ .pluto-campaign-count,.pluto-campaign-sample:last-child{grid-column:auto}
+ .pluto-campaign-frame{height:260px}
+}

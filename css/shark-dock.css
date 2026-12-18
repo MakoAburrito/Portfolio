@@ -1,0 +1,44 @@
+/* Shark DJ: same audio, multiple accessible locations.
+   Desktop: sticky sidebar / compact left dock on case studies.
+   Mobile: footer artwork + quick play/pause in menu or project header. */
+#music-persistent-root{position:relative;z-index:25}
+#music-persistent-root audio{display:none}
+.shark-project-dock:empty{display:none}
+@media (min-width:851px){
+  #music-persistent-root.has-project-dock .shark-project-dock{position:fixed;left:12px;bottom:18px;z-index:38;width:116px;max-width:calc(100vw - 24px)}
+  .shark-project-dock .shark-player{max-width:116px;padding:8px 4px;border-radius:16px;box-shadow:0 10px 30px #122c4950}
+  .shark-project-dock .shark-player-kicker{font-size:9px;letter-spacing:.04em}
+  .shark-project-dock .shark-music-art{width:66px;height:60px}
+  .shark-project-dock .shark-music-art img{width:72px;height:72px}
+  .shark-project-dock .shark-music-label{font-size:10px}
+  .shark-project-dock .shark-music-status{font-size:9px;line-height:1.25}
+  .shark-music-quick{display:none!important}
+}
+@media(max-width:850px){
+  .sidebar{overflow-y:auto;overscroll-behavior:contain}
+  .sidebar .shark-music-quick{width:calc(100% - 18px);margin:12px 9px 0;justify-content:center}
+  .shark-music-quick{display:inline-flex;gap:8px;align-items:center;border:1px solid #b8d3e6;border-radius:999px;background:#edf6fb;color:#22496d;padding:9px 13px;font-weight:800;font-size:12px;cursor:pointer;white-space:nowrap}
+  .shark-music-quick.is-playing{background:#dceef4;border-color:#7eafca}
+  .project-topbar .shark-music-quick{margin-left:auto;flex-shrink:0}
+  .shark-project-dock{display:none}
+  .project-music-zone{margin-top:20px}
+  .footer .shark-music-mobile-slot,.project-music-zone{scroll-margin-top:70px}
+}
+@media(max-width:470px){
+  .project-topbar .shark-music-quick{order:3;margin:6px 0 0;font-size:11px}
+  .project-top-links{flex-wrap:wrap}
+  .shark-music-quick{padding:8px 10px}
+}
+
+/* Tiny shark portrait also appears inside the mobile menu / project header. */
+@media (max-width:850px){
+  .shark-music-quick::before{
+    content:"";
+    width:27px;height:27px;flex:0 0 27px;
+    background:url('../images/shark-music/idle_shark_blink.gif') center/contain no-repeat;
+    border-radius:8px;
+  }
+  .shark-music-quick.is-playing::before{
+    background-image:url('../images/shark-music/music_shark.gif');
+  }
+}
